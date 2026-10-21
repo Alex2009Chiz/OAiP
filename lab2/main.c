@@ -26,6 +26,7 @@ int main(void)
     count=1;
     while (!isInCorect)
     {
+
         printf("Enter a, b, h and z:\n");
 
         if (scanf("%lf %lf %lf %lf", &a, &b, &h, &z) != 4)
