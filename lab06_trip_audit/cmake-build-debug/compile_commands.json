@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/CWorkspase/lab06_trip_audit/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\lab06_trip_audit.dir\\main.c.obj -c D:\\CWorkspase\\lab06_trip_audit\\main.c",
+  "file": "D:/CWorkspase/lab06_trip_audit/main.c",
+  "output": "D:/CWorkspase/lab06_trip_audit/cmake-build-debug/CMakeFiles/lab06_trip_audit.dir/main.c.obj"
+},
+{
+  "directory": "D:/CWorkspase/lab06_trip_audit/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\lab06_trip_audit.dir\\order.c.obj -c D:\\CWorkspase\\lab06_trip_audit\\order.c",
+  "file": "D:/CWorkspase/lab06_trip_audit/order.c",
+  "output": "D:/CWorkspase/lab06_trip_audit/cmake-build-debug/CMakeFiles/lab06_trip_audit.dir/order.c.obj"
+}
+]
