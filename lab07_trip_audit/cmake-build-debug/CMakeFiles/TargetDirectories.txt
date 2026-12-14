@@ -1,0 +1,3 @@
+D:/CWorkspase/lab07_trip_audit/cmake-build-debug/CMakeFiles/untitled.dir
+D:/CWorkspase/lab07_trip_audit/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/CWorkspase/lab07_trip_audit/cmake-build-debug/CMakeFiles/rebuild_cache.dir
